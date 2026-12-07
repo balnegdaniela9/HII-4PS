@@ -1,0 +1,483 @@
+HH_ID,Barangay,Household_Size,Monthly_Income,Non_Compliant_Months,Compliance_Status,Risk_Level
+H417,Brgy D,6,8489,1,Compliant,Low
+H473,Brgy D,5,3460,3,Needs Follow-up,Medium
+H182,Brgy B,4,16193,0,Compliant,Low
+H445,Brgy D,3,5859,0,Compliant,Low
+H298,Brgy C,7,3332,3,Needs Follow-up,Medium
+H149,Brgy B,6,4732,4,Non-Compliant,High
+H380,Brgy D,5,11003,0,Compliant,Low
+H419,Brgy D,4,10504,0,Compliant,Low
+H478,Brgy D,6,15427,2,Needs Follow-up,Low
+H228,Brgy B,5,13569,0,Compliant,Low
+H010,Brgy A,4,12215,2,Needs Follow-up,Low
+H176,Brgy B,5,7803,1,Compliant,Low
+H477,Brgy D,5,15409,0,Compliant,Low
+H324,Brgy C,6,15774,0,Compliant,Low
+H212,Brgy B,4,8625,2,Needs Follow-up,Medium
+H426,Brgy D,3,6117,0,Compliant,Low
+H085,Brgy A,4,15754,1,Compliant,Low
+H031,Brgy A,6,6859,1,Compliant,Low
+H239,Brgy C,3,14381,0,Compliant,Low
+H091,Brgy A,6,14170,0,Compliant,Low
+H248,Brgy C,4,6947,2,Needs Follow-up,Low
+H476,Brgy D,4,13667,0,Compliant,Low
+H282,Brgy C,3,8372,0,Compliant,Low
+H462,Brgy D,3,10295,0,Compliant,Low
+H034,Brgy A,3,5470,0,Compliant,Low
+H154,Brgy B,6,10395,0,Compliant,Low
+H474,Brgy D,5,6892,4,Non-Compliant,High
+H468,Brgy D,6,12499,1,Compliant,Low
+H078,Brgy A,6,11751,0,Compliant,Low
+H071,Brgy A,5,7393,3,Needs Follow-up,Medium
+H074,Brgy A,7,6771,5,Non-Compliant,High
+H460,Brgy D,3,14093,2,Needs Follow-up,Low
+H437,Brgy D,4,6479,2,Needs Follow-up,Medium
+H079,Brgy A,4,2812,3,Needs Follow-up,Medium
+H001,Brgy A,9,1834,6,Non-Compliant,High
+H012,Brgy A,9,4318,4,Non-Compliant,High
+H105,Brgy A,4,14402,0,Compliant,Low
+H118,Brgy A,7,5489,4,Non-Compliant,Medium
+H361,Brgy D,5,8062,4,Non-Compliant,Medium
+H407,Brgy D,5,8058,0,Compliant,Low
+H132,Brgy B,6,6648,3,Needs Follow-up,Medium
+H223,Brgy B,3,9139,1,Compliant,Low
+H056,Brgy A,5,11988,0,Compliant,Low
+H461,Brgy D,3,5661,0,Compliant,Low
+H019,Brgy A,3,13919,0,Compliant,Low
+H064,Brgy A,6,10353,0,Compliant,Low
+H069,Brgy A,7,4395,5,Non-Compliant,High
+H125,Brgy B,6,14275,0,Compliant,Low
+H455,Brgy D,6,13470,0,Compliant,Low
+H040,Brgy A,7,6028,8,Non-Compliant,High
+H429,Brgy D,3,6783,0,Compliant,Low
+H398,Brgy D,3,13920,0,Compliant,Low
+H186,Brgy B,7,2027,4,Non-Compliant,High
+H251,Brgy C,9,3448,6,Non-Compliant,High
+H383,Brgy D,3,9758,0,Compliant,Low
+H430,Brgy D,3,10833,0,Compliant,Low
+H210,Brgy B,3,9147,0,Compliant,Low
+H262,Brgy C,6,15123,0,Compliant,Low
+H102,Brgy A,6,7352,1,Compliant,Low
+H342,Brgy D,7,5872,4,Non-Compliant,Medium
+H194,Brgy B,9,1305,4,Non-Compliant,High
+H308,Brgy C,3,8850,0,Compliant,Low
+H181,Brgy B,6,12605,1,Compliant,Low
+H269,Brgy C,5,9149,0,Compliant,Low
+H087,Brgy A,5,12811,0,Compliant,Low
+H094,Brgy A,3,14250,0,Compliant,Low
+H138,Brgy B,4,16178,2,Needs Follow-up,Low
+H083,Brgy A,5,5865,0,Compliant,Low
+H466,Brgy D,3,5574,0,Compliant,Low
+H472,Brgy D,4,10168,0,Compliant,Low
+H267,Brgy C,9,5316,8,Non-Compliant,High
+H073,Brgy A,6,5736,3,Needs Follow-up,Medium
+H077,Brgy A,6,8494,0,Compliant,Low
+H399,Brgy D,3,17897,2,Needs Follow-up,Low
+H313,Brgy C,4,5198,2,Needs Follow-up,Medium
+H080,Brgy A,6,16291,0,Compliant,Low
+H363,Brgy D,7,6868,4,Non-Compliant,Medium
+H196,Brgy B,7,9234,2,Needs Follow-up,Medium
+H177,Brgy B,5,2687,3,Needs Follow-up,Medium
+H334,Brgy D,4,11458,0,Compliant,Low
+H141,Brgy B,8,6553,3,Needs Follow-up,Medium
+H193,Brgy B,4,15272,0,Compliant,Low
+H337,Brgy D,6,7437,3,Needs Follow-up,Medium
+H076,Brgy A,6,8877,4,Non-Compliant,Medium
+H424,Brgy D,8,2250,7,Non-Compliant,High
+H016,Brgy A,4,17366,0,Compliant,Low
+H378,Brgy D,5,7749,3,Needs Follow-up,Medium
+H375,Brgy D,6,17170,1,Compliant,Low
+H020,Brgy A,4,10906,1,Compliant,Low
+H451,Brgy D,3,11031,0,Compliant,Low
+H323,Brgy C,4,9821,1,Compliant,Low
+H057,Brgy A,8,5820,3,Needs Follow-up,Medium
+H219,Brgy B,3,16122,0,Compliant,Low
+H393,Brgy D,6,11190,0,Compliant,Low
+H322,Brgy C,6,6853,2,Needs Follow-up,Low
+H335,Brgy D,4,13420,2,Needs Follow-up,Low
+H127,Brgy B,5,11208,1,Compliant,Low
+H411,Brgy D,5,9002,0,Compliant,Low
+H026,Brgy A,5,1259,8,Non-Compliant,High
+H221,Brgy B,3,12845,2,Needs Follow-up,Low
+H396,Brgy D,6,3822,3,Needs Follow-up,Medium
+H232,Brgy C,5,13713,0,Compliant,Low
+H325,Brgy C,3,12269,0,Compliant,Low
+H043,Brgy A,5,12128,1,Compliant,Low
+H413,Brgy D,4,6128,0,Compliant,Low
+H295,Brgy C,6,6386,0,Compliant,Low
+H376,Brgy D,6,17958,1,Compliant,Low
+H326,Brgy D,7,2928,3,Needs Follow-up,Medium
+H272,Brgy C,5,6007,2,Needs Follow-up,Medium
+H389,Brgy D,4,7001,0,Compliant,Low
+H394,Brgy D,7,4981,5,Non-Compliant,High
+H155,Brgy B,6,15135,0,Compliant,Low
+H425,Brgy D,6,14770,0,Compliant,Low
+H023,Brgy A,6,9389,4,Non-Compliant,Medium
+H318,Brgy C,6,7042,0,Compliant,Low
+H047,Brgy A,5,14743,2,Needs Follow-up,Low
+H032,Brgy A,9,1087,4,Non-Compliant,High
+H114,Brgy A,4,11562,1,Compliant,Low
+H273,Brgy C,6,9904,0,Compliant,Low
+H312,Brgy C,4,15731,0,Compliant,Low
+H395,Brgy D,5,6454,1,Compliant,Low
+H397,Brgy D,4,12178,0,Compliant,Low
+H058,Brgy A,5,11002,0,Compliant,Low
+H287,Brgy C,6,15045,1,Compliant,Low
+H133,Brgy B,4,9774,4,Non-Compliant,Medium
+H405,Brgy D,6,13856,1,Compliant,Low
+H025,Brgy A,6,16430,0,Compliant,Low
+H018,Brgy A,3,6585,0,Compliant,Low
+H402,Brgy D,4,8861,0,Compliant,Low
+H067,Brgy A,7,3864,6,Non-Compliant,High
+H423,Brgy D,3,10351,0,Compliant,Low
+H385,Brgy D,4,4259,4,Non-Compliant,Medium
+H095,Brgy A,6,16965,1,Compliant,Low
+H174,Brgy B,5,6704,2,Needs Follow-up,Medium
+H226,Brgy B,4,8964,2,Needs Follow-up,Medium
+H024,Brgy A,4,3329,4,Non-Compliant,Medium
+H250,Brgy C,6,5188,4,Non-Compliant,Medium
+H449,Brgy D,4,11189,2,Needs Follow-up,Low
+H246,Brgy C,7,6495,3,Needs Follow-up,Medium
+H006,Brgy A,6,9337,1,Compliant,Low
+H117,Brgy A,3,11908,0,Compliant,Low
+H046,Brgy A,5,6299,0,Compliant,Low
+H017,Brgy A,3,16057,0,Compliant,Low
+H446,Brgy D,6,7759,1,Compliant,Low
+H347,Brgy D,6,14601,0,Compliant,Low
+H004,Brgy A,7,9413,3,Needs Follow-up,Medium
+H204,Brgy B,5,4217,3,Needs Follow-up,Medium
+H311,Brgy C,6,5887,3,Needs Follow-up,Medium
+H061,Brgy A,3,6743,0,Compliant,Low
+H111,Brgy A,8,9486,3,Needs Follow-up,Medium
+H403,Brgy D,4,4075,3,Needs Follow-up,Medium
+H404,Brgy D,4,14920,0,Compliant,Low
+H030,Brgy A,4,5377,0,Compliant,Low
+H173,Brgy B,6,9507,0,Compliant,Low
+H156,Brgy B,5,14226,0,Compliant,Low
+H027,Brgy A,5,5311,2,Needs Follow-up,Low
+H008,Brgy A,4,11919,0,Compliant,Low
+H439,Brgy D,4,8749,0,Compliant,Low
+H109,Brgy A,4,7104,4,Non-Compliant,Medium
+H038,Brgy A,6,17587,1,Compliant,Low
+H158,Brgy B,3,16263,1,Compliant,Low
+H450,Brgy D,6,3040,4,Non-Compliant,High
+H119,Brgy A,4,7231,2,Needs Follow-up,Medium
+H115,Brgy A,5,6904,4,Non-Compliant,Medium
+H440,Brgy D,5,5548,5,Non-Compliant,High
+H315,Brgy C,3,6907,2,Needs Follow-up,Low
+H145,Brgy B,7,8220,3,Needs Follow-up,Medium
+H359,Brgy D,3,14957,0,Compliant,Low
+H369,Brgy D,4,9713,0,Compliant,Low
+H183,Brgy B,5,12657,2,Needs Follow-up,Low
+H254,Brgy C,4,6942,2,Needs Follow-up,Low
+H263,Brgy C,6,16196,1,Compliant,Low
+H431,Brgy D,9,6718,8,Non-Compliant,High
+H142,Brgy B,6,10778,2,Needs Follow-up,Low
+H355,Brgy D,5,9156,2,Needs Follow-up,Medium
+H068,Brgy A,6,3214,2,Needs Follow-up,Medium
+H209,Brgy B,3,7487,0,Compliant,Low
+H169,Brgy B,7,2811,4,Non-Compliant,High
+H365,Brgy D,8,7885,3,Needs Follow-up,Medium
+H238,Brgy C,5,7150,0,Compliant,Low
+H305,Brgy C,8,3505,3,Needs Follow-up,Medium
+H110,Brgy A,6,8078,3,Needs Follow-up,Medium
+H448,Brgy D,6,16574,0,Compliant,Low
+H146,Brgy B,8,2560,4,Non-Compliant,Medium
+H249,Brgy C,3,17255,0,Compliant,Low
+H153,Brgy B,5,12938,1,Compliant,Low
+H205,Brgy B,4,16885,0,Compliant,Low
+H352,Brgy D,3,8361,0,Compliant,Low
+H084,Brgy A,7,1088,8,Non-Compliant,High
+H230,Brgy C,8,3431,3,Needs Follow-up,Medium
+H166,Brgy B,4,5080,3,Needs Follow-up,Medium
+H245,Brgy C,4,11828,0,Compliant,Low
+H348,Brgy D,8,1897,6,Non-Compliant,High
+H075,Brgy A,6,12258,1,Compliant,Low
+H300,Brgy C,4,5563,4,Non-Compliant,Medium
+H200,Brgy B,4,3719,4,Non-Compliant,Medium
+H235,Brgy C,6,12194,0,Compliant,Low
+H120,Brgy A,4,9405,0,Compliant,Low
+H428,Brgy D,8,5489,4,Non-Compliant,Medium
+H291,Brgy C,6,4783,3,Needs Follow-up,Medium
+H343,Brgy D,9,2666,7,Non-Compliant,High
+H371,Brgy D,6,8925,3,Needs Follow-up,Medium
+H211,Brgy B,3,6167,1,Compliant,Low
+H332,Brgy D,4,10168,0,Compliant,Low
+H421,Brgy D,6,4011,4,Non-Compliant,Medium
+H372,Brgy D,5,10756,0,Compliant,Low
+H266,Brgy C,5,9911,4,Non-Compliant,Medium
+H037,Brgy A,5,2469,8,Non-Compliant,High
+H197,Brgy B,5,9829,2,Needs Follow-up,Medium
+H140,Brgy B,3,13448,1,Compliant,Low
+H354,Brgy D,5,14530,0,Compliant,Low
+H229,Brgy C,5,8919,0,Compliant,Low
+H453,Brgy D,3,10392,0,Compliant,Low
+H278,Brgy C,6,6287,6,Non-Compliant,High
+H060,Brgy A,6,11164,0,Compliant,Low
+H112,Brgy A,7,6485,3,Needs Follow-up,Medium
+H319,Brgy C,7,9366,3,Needs Follow-up,Medium
+H256,Brgy C,8,9877,4,Non-Compliant,Medium
+H007,Brgy A,6,4807,7,Non-Compliant,High
+H350,Brgy D,5,7463,0,Compliant,Low
+H336,Brgy D,4,14355,1,Compliant,Low
+H159,Brgy B,5,7563,2,Needs Follow-up,Medium
+H151,Brgy B,8,2578,6,Non-Compliant,High
+H178,Brgy B,5,4748,2,Needs Follow-up,Medium
+H382,Brgy D,6,8779,1,Compliant,Low
+H185,Brgy B,7,5726,5,Non-Compliant,High
+H275,Brgy C,4,5607,0,Compliant,Low
+H011,Brgy A,7,3459,3,Needs Follow-up,Medium
+H370,Brgy D,6,16015,2,Needs Follow-up,Low
+H104,Brgy A,6,3958,3,Needs Follow-up,Medium
+H082,Brgy A,3,11338,0,Compliant,Low
+H039,Brgy A,5,16000,1,Compliant,Low
+H306,Brgy C,4,14712,1,Compliant,Low
+H168,Brgy B,7,2212,5,Non-Compliant,High
+H452,Brgy D,3,5350,0,Compliant,Low
+H288,Brgy C,8,7105,4,Non-Compliant,Medium
+H285,Brgy C,4,8042,0,Compliant,Low
+H199,Brgy B,4,4675,2,Needs Follow-up,Medium
+H438,Brgy D,4,9836,0,Compliant,Low
+H415,Brgy D,6,14708,0,Compliant,Low
+H481,Brgy D,7,3302,6,Non-Compliant,High
+H195,Brgy B,6,4814,4,Non-Compliant,High
+H090,Brgy A,3,9042,0,Compliant,Low
+H147,Brgy B,8,5451,3,Needs Follow-up,Medium
+H164,Brgy B,6,8010,3,Needs Follow-up,Medium
+H381,Brgy D,3,8723,0,Compliant,Low
+H148,Brgy B,3,16802,0,Compliant,Low
+H003,Brgy A,5,11347,0,Compliant,Low
+H093,Brgy A,6,8174,2,Needs Follow-up,Medium
+H409,Brgy D,3,8476,1,Compliant,Low
+H070,Brgy A,5,14126,0,Compliant,Low
+H279,Brgy C,6,3868,5,Non-Compliant,High
+H124,Brgy B,7,3777,3,Needs Follow-up,Medium
+H358,Brgy D,3,7238,0,Compliant,Low
+H097,Brgy A,3,13462,2,Needs Follow-up,Low
+H144,Brgy B,3,9797,0,Compliant,Low
+H240,Brgy C,4,6716,0,Compliant,Low
+H422,Brgy D,4,14287,1,Compliant,Low
+H098,Brgy A,9,3689,6,Non-Compliant,High
+H418,Brgy D,8,5911,3,Needs Follow-up,Medium
+H123,Brgy B,3,12365,0,Compliant,Low
+H184,Brgy B,6,13731,1,Compliant,Low
+H203,Brgy B,6,11074,1,Compliant,Low
+H247,Brgy C,6,8480,0,Compliant,Low
+H297,Brgy C,4,16023,0,Compliant,Low
+H290,Brgy C,9,1826,6,Non-Compliant,High
+H341,Brgy D,6,15998,0,Compliant,Low
+H292,Brgy C,5,6260,1,Compliant,Low
+H384,Brgy D,7,5908,3,Needs Follow-up,Medium
+H276,Brgy C,3,14455,2,Needs Follow-up,Low
+H126,Brgy B,9,4722,8,Non-Compliant,High
+H457,Brgy D,4,11827,0,Compliant,Low
+H224,Brgy B,6,2778,7,Non-Compliant,High
+H406,Brgy D,6,9524,4,Non-Compliant,Medium
+H220,Brgy B,6,16945,0,Compliant,Low
+H130,Brgy B,5,16269,0,Compliant,Low
+H408,Brgy D,4,7176,1,Compliant,Low
+H281,Brgy C,7,3810,4,Non-Compliant,High
+H435,Brgy D,5,14697,0,Compliant,Low
+H366,Brgy D,5,10725,0,Compliant,Low
+H302,Brgy C,6,7311,0,Compliant,Low
+H374,Brgy D,6,17408,1,Compliant,Low
+H433,Brgy D,7,6049,2,Needs Follow-up,Medium
+H356,Brgy D,7,3718,2,Needs Follow-up,Medium
+H470,Brgy D,4,11482,0,Compliant,Low
+H113,Brgy A,6,6112,7,Non-Compliant,High
+H180,Brgy B,6,2954,3,Needs Follow-up,Medium
+H299,Brgy C,3,5561,1,Compliant,Low
+H330,Brgy D,3,14802,0,Compliant,Low
+H321,Brgy C,3,13586,0,Compliant,Low
+H464,Brgy D,5,14806,1,Compliant,Low
+H480,Brgy D,9,3706,5,Non-Compliant,High
+H234,Brgy C,3,8445,2,Needs Follow-up,Low
+H303,Brgy C,4,13459,0,Compliant,Low
+H165,Brgy B,6,11445,0,Compliant,Low
+H137,Brgy B,4,17523,1,Compliant,Low
+H198,Brgy B,4,7997,0,Compliant,Low
+H259,Brgy C,5,10369,0,Compliant,Low
+H233,Brgy C,5,15327,0,Compliant,Low
+H116,Brgy A,8,5054,3,Needs Follow-up,Medium
+H121,Brgy B,5,5322,2,Needs Follow-up,Low
+H339,Brgy D,7,3056,6,Non-Compliant,High
+H225,Brgy B,4,13264,0,Compliant,Low
+H391,Brgy D,5,4796,8,Non-Compliant,High
+H357,Brgy D,3,14766,1,Compliant,Low
+H128,Brgy B,4,16744,1,Compliant,Low
+H286,Brgy C,6,9065,0,Compliant,Low
+H400,Brgy D,5,1635,6,Non-Compliant,High
+H108,Brgy A,5,10288,0,Compliant,Low
+H410,Brgy D,3,16905,1,Compliant,Low
+H317,Brgy C,4,9058,3,Needs Follow-up,Medium
+H134,Brgy B,8,5929,5,Non-Compliant,High
+H353,Brgy D,5,9223,0,Compliant,Low
+H045,Brgy A,4,2897,3,Needs Follow-up,Medium
+H454,Brgy D,4,6411,3,Needs Follow-up,Medium
+H066,Brgy A,4,9121,0,Compliant,Low
+H284,Brgy C,6,7551,3,Needs Follow-up,Medium
+H086,Brgy A,3,9839,0,Compliant,Low
+H243,Brgy C,6,16016,0,Compliant,Low
+H187,Brgy B,5,10553,0,Compliant,Low
+H160,Brgy B,6,10523,0,Compliant,Low
+H013,Brgy A,5,17170,1,Compliant,Low
+H036,Brgy A,4,15420,0,Compliant,Low
+H029,Brgy A,9,6383,7,Non-Compliant,High
+H171,Brgy B,8,9156,3,Needs Follow-up,Medium
+H143,Brgy B,5,2912,2,Needs Follow-up,Medium
+H387,Brgy D,8,5879,3,Needs Follow-up,Medium
+H333,Brgy D,3,10643,0,Compliant,Low
+H222,Brgy B,3,9700,1,Compliant,Low
+H096,Brgy A,6,7606,0,Compliant,Low
+H052,Brgy A,4,12696,2,Needs Follow-up,Low
+H241,Brgy C,6,17698,0,Compliant,Low
+H362,Brgy D,7,6595,3,Needs Follow-up,Medium
+H368,Brgy D,9,5205,6,Non-Compliant,High
+H179,Brgy B,6,9511,0,Compliant,Low
+H042,Brgy A,5,14066,0,Compliant,Low
+H377,Brgy D,4,6368,1,Compliant,Low
+H207,Brgy B,6,8209,0,Compliant,Low
+H283,Brgy C,9,1539,6,Non-Compliant,High
+H255,Brgy C,5,5092,4,Non-Compliant,High
+H401,Brgy D,6,6537,1,Compliant,Low
+H005,Brgy A,8,5028,5,Non-Compliant,High
+H257,Brgy C,4,9454,0,Compliant,Low
+H434,Brgy D,5,8275,0,Compliant,Low
+H101,Brgy A,4,11101,0,Compliant,Low
+H227,Brgy B,3,9983,0,Compliant,Low
+H458,Brgy D,5,17082,0,Compliant,Low
+H214,Brgy B,6,3166,2,Needs Follow-up,Medium
+H172,Brgy B,5,11540,1,Compliant,Low
+H099,Brgy A,6,10103,0,Compliant,Low
+H293,Brgy C,6,7126,3,Needs Follow-up,Medium
+H216,Brgy B,5,8871,2,Needs Follow-up,Medium
+H062,Brgy A,6,8961,0,Compliant,Low
+H048,Brgy A,5,5912,0,Compliant,Low
+H033,Brgy A,9,4938,5,Non-Compliant,High
+H268,Brgy C,5,16539,0,Compliant,Low
+H328,Brgy D,3,15756,1,Compliant,Low
+H201,Brgy B,4,8573,0,Compliant,Low
+H432,Brgy D,3,10908,1,Compliant,Low
+H028,Brgy A,3,13103,0,Compliant,Low
+H379,Brgy D,4,13239,0,Compliant,Low
+H231,Brgy C,3,8071,0,Compliant,Low
+H261,Brgy C,5,17347,1,Compliant,Low
+H289,Brgy C,4,6915,4,Non-Compliant,Medium
+H163,Brgy B,6,7427,0,Compliant,Low
+H412,Brgy D,3,11630,0,Compliant,Low
+H139,Brgy B,4,8145,2,Needs Follow-up,Low
+H063,Brgy A,6,12943,0,Compliant,Low
+H136,Brgy B,3,8871,0,Compliant,Low
+H129,Brgy B,4,17522,1,Compliant,Low
+H469,Brgy D,5,3777,4,Non-Compliant,Medium
+H009,Brgy A,3,17497,0,Compliant,Low
+H327,Brgy D,6,5703,0,Compliant,Low
+H447,Brgy D,6,13402,0,Compliant,Low
+H065,Brgy A,5,7829,0,Compliant,Low
+H301,Brgy C,3,14448,1,Compliant,Low
+H015,Brgy A,6,17827,0,Compliant,Low
+H157,Brgy B,4,6489,0,Compliant,Low
+H041,Brgy A,6,3737,4,Non-Compliant,High
+H443,Brgy D,4,11785,0,Compliant,Low
+H392,Brgy D,6,12652,0,Compliant,Low
+H217,Brgy B,6,8901,3,Needs Follow-up,Medium
+H280,Brgy C,5,11225,0,Compliant,Low
+H420,Brgy D,4,12638,1,Compliant,Low
+H416,Brgy D,3,5342,0,Compliant,Low
+H338,Brgy D,6,12981,0,Compliant,Low
+H237,Brgy C,6,6184,1,Compliant,Low
+H208,Brgy B,4,11432,0,Compliant,Low
+H213,Brgy B,5,14182,0,Compliant,Low
+H296,Brgy C,5,11812,0,Compliant,Low
+H441,Brgy D,4,8700,3,Needs Follow-up,Medium
+H252,Brgy C,5,6223,1,Compliant,Low
+H471,Brgy D,6,17622,0,Compliant,Low
+H442,Brgy D,3,10010,0,Compliant,Low
+H304,Brgy C,3,7408,0,Compliant,Low
+H351,Brgy D,6,7724,3,Needs Follow-up,Medium
+H270,Brgy C,3,12553,0,Compliant,Low
+H202,Brgy B,4,10332,0,Compliant,Low
+H162,Brgy B,4,6506,3,Needs Follow-up,Medium
+H044,Brgy A,3,10834,1,Compliant,Low
+H218,Brgy B,6,7115,1,Compliant,Low
+H191,Brgy B,3,5666,0,Compliant,Low
+H310,Brgy C,5,9269,1,Compliant,Low
+H260,Brgy C,7,7396,3,Needs Follow-up,Medium
+H106,Brgy A,5,4516,2,Needs Follow-up,Medium
+H054,Brgy A,3,10805,0,Compliant,Low
+H390,Brgy D,4,13056,2,Needs Follow-up,Low
+H002,Brgy A,3,15218,0,Compliant,Low
+H427,Brgy D,3,7279,1,Compliant,Low
+H465,Brgy D,6,6445,4,Non-Compliant,Medium
+H050,Brgy A,3,10350,0,Compliant,Low
+H081,Brgy A,4,6009,0,Compliant,Low
+H206,Brgy B,3,9333,0,Compliant,Low
+H035,Brgy A,6,5671,0,Compliant,Low
+H264,Brgy C,5,2524,2,Needs Follow-up,Medium
+H367,Brgy D,7,1139,6,Non-Compliant,High
+H092,Brgy A,5,3002,7,Non-Compliant,High
+H340,Brgy D,6,7304,0,Compliant,Low
+H456,Brgy D,5,5078,3,Needs Follow-up,Medium
+H053,Brgy A,5,8308,1,Compliant,Low
+H346,Brgy D,8,3198,7,Non-Compliant,High
+H265,Brgy C,3,10925,1,Compliant,Low
+H242,Brgy C,5,5674,0,Compliant,Low
+H014,Brgy A,5,11232,0,Compliant,Low
+H316,Brgy C,3,17478,0,Compliant,Low
+H089,Brgy A,4,17942,1,Compliant,Low
+H388,Brgy D,9,2155,5,Non-Compliant,High
+H274,Brgy C,5,2993,4,Non-Compliant,High
+H167,Brgy B,3,6071,0,Compliant,Low
+H329,Brgy D,4,11903,2,Needs Follow-up,Low
+H475,Brgy D,5,5403,1,Compliant,Low
+H135,Brgy B,4,13281,1,Compliant,Low
+H307,Brgy C,3,14359,0,Compliant,Low
+H463,Brgy D,9,6115,4,Non-Compliant,High
+H320,Brgy C,6,9783,3,Needs Follow-up,Medium
+H244,Brgy C,5,13056,0,Compliant,Low
+H055,Brgy A,4,12036,2,Needs Follow-up,Low
+H364,Brgy D,5,9000,0,Compliant,Low
+H051,Brgy A,4,8277,2,Needs Follow-up,Medium
+H175,Brgy B,6,4795,4,Non-Compliant,Medium
+H190,Brgy B,4,8045,4,Non-Compliant,Medium
+H479,Brgy D,4,15049,0,Compliant,Low
+H188,Brgy B,5,15134,2,Needs Follow-up,Low
+H170,Brgy B,4,16450,0,Compliant,Low
+H059,Brgy A,9,3424,7,Non-Compliant,High
+H049,Brgy A,6,7848,0,Compliant,Low
+H345,Brgy D,6,9695,0,Compliant,Low
+H236,Brgy C,4,5411,3,Needs Follow-up,Medium
+H253,Brgy C,4,10135,0,Compliant,Low
+H022,Brgy A,5,10750,0,Compliant,Low
+H314,Brgy C,6,3170,4,Non-Compliant,Medium
+H161,Brgy B,4,13297,2,Needs Follow-up,Low
+H277,Brgy C,6,11147,0,Compliant,Low
+H444,Brgy D,6,12333,0,Compliant,Low
+H192,Brgy B,4,17800,0,Compliant,Low
+H386,Brgy D,3,12864,1,Compliant,Low
+H294,Brgy C,6,1490,4,Non-Compliant,High
+H414,Brgy D,3,6284,1,Compliant,Low
+H344,Brgy D,5,14763,0,Compliant,Low
+H258,Brgy C,6,13378,1,Compliant,Low
+H309,Brgy C,6,5966,2,Needs Follow-up,Low
+H150,Brgy B,6,16156,0,Compliant,Low
+H131,Brgy B,5,14522,0,Compliant,Low
+H152,Brgy B,4,14876,0,Compliant,Low
+H360,Brgy D,7,4608,3,Needs Follow-up,Medium
+H100,Brgy A,4,14820,0,Compliant,Low
+H373,Brgy D,3,15519,0,Compliant,Low
+H088,Brgy A,3,9744,2,Needs Follow-up,Low
+H459,Brgy D,6,15415,0,Compliant,Low
+H331,Brgy D,4,8648,2,Needs Follow-up,Low
+H215,Brgy B,8,4541,5,Non-Compliant,High
+H467,Brgy D,3,9211,2,Needs Follow-up,Low
+H122,Brgy B,6,3522,6,Non-Compliant,High
+H482,Brgy D,5,9555,0,Compliant,Low
+H021,Brgy A,5,4715,3,Needs Follow-up,Medium
+H189,Brgy B,3,6815,0,Compliant,Low
+H072,Brgy A,4,8406,3,Needs Follow-up,Medium
+H107,Brgy A,5,16104,1,Compliant,Low
+H271,Brgy C,6,7013,4,Non-Compliant,Medium
+H349,Brgy D,8,7939,3,Needs Follow-up,Medium
+H436,Brgy D,5,9823,1,Compliant,Low
+H103,Brgy A,6,4793,4,Non-Compliant,High
